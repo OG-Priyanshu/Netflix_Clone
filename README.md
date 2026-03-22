@@ -25,7 +25,7 @@ Organized HTML structure
 
 🚀 Project Status
 
-Currently built with HTML & CSS only
+Currently built with HTML & CSS and Javascript
 
 Will be gradually improved with more features and interactivity
 
