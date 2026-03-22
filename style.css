@@ -272,6 +272,135 @@ nav select{
   opacity: 0.8;
 }
 
+/* FAQ SECTION */
+.faq {
+  padding: 60px;
+}
+
+.faq h2 {
+  margin-bottom: 20px;
+}
+
+/* BOX */
+.faq-box {
+  margin-bottom: 10px;
+}
+
+/* QUESTION */
+.question {
+  background: #2d2d2d;
+  padding: 20px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.question:hover {
+  background: #414141;
+}
+
+/* PLUS ICON */
+.plus {
+  font-size: 30px;
+}
+
+/* ANSWER */
+.answer {
+  background: #2d2d2d;
+  padding: 0 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+/* ACTIVE STATE */
+.faq-box.active .answer {
+  padding: 20px;
+  max-height: 200px;
+}
+
+.cta {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.cta p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.cta-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.cta-box input {
+  width: 550px;
+  padding: 15px;
+  background: black;
+  border: 1px solid #555;
+  color: white;
+  border-radius: 5px;
+}
+
+.cta-box button {
+  padding: 15px 30px;
+  background: red;
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.footer {
+  padding: 60px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* CONTACT */
+.contact {
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.footer-grid a {
+  display: block;
+  margin-bottom: 10px;
+  color: #aaa;
+  text-decoration: underline;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  margin-top: 40px;
+}
+
+.footer-bottom select {
+  background: black;
+  color: white;
+  padding: 8px 20px;
+  border: 1px solid #555;
+  margin-bottom: 20px;
+}
+
+.footer-bottom p {
+  margin-bottom: 10px;
+}
+
+.recaptcha a {
+  color: #0071eb;
+}
+
 
 
 
